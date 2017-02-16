@@ -1,9 +1,9 @@
 [[images/logo.png]]
 
-1. <a href="#what> What is supplychainpy? </a>
-2. <a href="#purpose> What is it For? </a>
-3. <a href="#problem> What problem does supplychainpy Solve? </a> 
-4. <a href="#principle> What is supplychainpy? </a> 
+1. <a href="#what"> What is supplychainpy? </a>
+2. <a href="#purpose"> What is it For? </a>
+3. <a href="#problem"> What problem does supplychainpy Solve? </a> 
+4. <a href="#principle"> What is supplychainpy? </a> 
 
 <a name="what"/>
 ##What is Supplychainpy?
