@@ -1,8 +1,8 @@
 # Contribute
 
-The aim of this section, is to assist those seeing to contribute. This section covers:
+The aim of this section is to assist those seeing to contribute. This section covers:
 
-1. <a href="#How">How to contribute</a>
+1. <a href="#How">How to Contribute</a>
 2. <a href="#Settings">Setting up a Development Environment</a>
 3. <a href="#Structure">Library Structure</a>
 4. <a href="#Contribution">Your Code Contribution</a>
@@ -26,7 +26,7 @@ A development environment can be set up using the Anaconda package management en
 
 ### Set up Conda Environment
 
-1. Install Anaconda from [Continum Analytics](https://www.continuum.io/downloads). 
+1. Install Anaconda from [Continuum Analytics](https://www.continuum.io/downloads). 
 
 2. Create a conda environment substituting `environment-name` with a memorable name:
 
@@ -48,20 +48,20 @@ A development environment can be set up using the Anaconda package management en
     $ source activate environment-name
     ```
     
-4.    Install requirements for development (make sure you are in the root folder of the supplychainpy library check to see if you can see the dev_requirements.txt file in the current folder with 'DIR' or 'ls' on Windows or nix respectively):
+4.    Install requirements for development (make sure you are in the root folder of the supplychainpy library check to see if you can see the dev_requirements.txt file in the current folder):
     
     ```
     $ pip install dev_requiments.txt
     
     ```
     
-5. Run all the unit test to verify your environment is setup correctly. This may take a little time depending on your machine, maybe get some coffee. If any of the tests fail due to missing package, install the missing package:
+5. Run all the unit test to verify your environment is setup correctly. This may take some time depending on your machine; you might want to get some coffee. If any of the tests fail due to missing package, install the missing package:
 
     ```
     $ python -m unittest discover tests/    
     ```    
 
-6. All good? Awesome! Happy Deving (if not check the issues board and raise a new [issue](https://github.com/KevinFasusi/supplychainpy/issues) and label as a bug and copy and paste the output. In addition to posting a bug hop on <a href="#Slack"> slack</a>).
+6. All good? Awesome! Happy Dev'ing (if not check the issues board and raise a new [issue](https://github.com/KevinFasusi/supplychainpy/issues). Make sure to copy and paste the output. In addition to posting an issue, hop on <a href="#Slack"> slack</a>).
 
 <a name="Structure"/>
 ## Library Structure
@@ -75,24 +75,17 @@ The public API consists of the following modules:
 - model_inventory.py
 - model_decisions.py
 - model_demand.py
-- model_distribution.py
-- model_production.py
-- model_warehouse.py
 - simulate.py
-
-### Supporting Modules
-
-(link the list of supporting modules to the documentation and docstrings.)
 
 ### Reporting Package
 
-Most of the public API modules have corresponding packages with the 'model_' prefix removed, containing the supporting classes and modules. This separation of concerns allows for changes in the logic without breaking contracts making it easier for the refactoring.
+Most of the public API modules have corresponding packages with the 'model_' prefix removed, containing the supporting classes and modules. Seperating the interface from the main code, allows easier refactoring and changes to the logic without breaking contracts.
 
 ### Supporting Documentation
 
-Each issue marked as 'community' will contain information on what is required. Any relevant module and class will also be specified. 
+Each issue marked as 'community' will contain information regarding the contribution. Any relevant module and class currently in the library, will be indicated. 
 
-Some tests for the public API may already be written. The tests can be essential or for guidance and will be indicated accordingly. It is expected that any other tests required will also be added by the contributor, to maintain a high level of coverage.
+Some tests for the public API may already be written. The tests may either be essential or for guidance and will be indicated accordingly. It is expected that any other tests required will be added by the contributor, to maintain a high level of coverage.
 
 <a name="Contribution"/>
 ## Your Code Contribution 
@@ -100,22 +93,22 @@ Some tests for the public API may already be written. The tests can be essential
 As much as possible, following the usual rules for good design is expected.
 
 - Don't repeat yourself (DRY). 
-- Small functions, single purpose functions (as much as possible)
+- Small functions, single purpose functions.
 - Aim for orthogonality (package independence).
 - Careful consideration of third party dependencies (let's talk about [it](mailto:kevin@supplybi.com))
-
 
 Comments can quickly become obsolete and litter the code base, so use them sparingly.
 
 ### Docstrings with Examples
 
-For all functions please provide docstrings and examples. The [Google](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) style format followed in this library. If you are using an IDE like [Pycharm](https://www.jetbrains.com/pycharm/?fromMenu) then you can set this style as a [default](https://www.jetbrains.com/help/pycharm/2016.3/python-integrated-tools.html).
+For all functions please provide docstrings and examples. The [Google](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) style format followed in this library. If you are using an IDE like [PyCharm](https://www.jetbrains.com/pycharm/?fromMenu) then you can set this style as a [default](https://www.jetbrains.com/help/pycharm/2016.3/python-integrated-tools.html).
 
 ### Documentation
 
-All public APIs must be accompanied by documentation in addition to the docstrings. The documentation should detail the functionality and how to use it in a given context. The documentation is located in the docs folder. 
+All public APIs must be accompanied by documentation in addition to the docstrings. The documentation should detail the functionality and an example. The documentation is located in the docs folder. 
 
-Sphinx is used to compile the documentation. All of the documentation is written in restructured text. The markup language guide for rst can be found [here]()
+Sphinx is used to compile the documentation. All of the documentation is written in restructured text. The markup language guide for rst can be found [here](http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html).
+
 Add documentation with the following steps:
 
 1. Add an '.rst' file to the main docs folder. Give the file an obvious file name that corresponds to the feature you have implemented. 
@@ -135,9 +128,9 @@ Add documentation with the following steps:
     
 <a name="Issues"/> 
 ## Open Issues Specifically Marked as Community
-
+**To be updated**
 
 <a name="Slack"/>
 ## Join the Slack Channel
 
-Reach out, we want to build a friendly collaborative environment with plenty of healthy debate about the direction and the code. Send an [email](mailto:kevin@supplybi.com) requesting an invite to our slack channel and we will get back to you ASAP.
+Reach out! We want to build a friendly collaborative environment with plenty of healthy debate about the direction and the code. Send an [email](mailto:kevin@supplybi.com) requesting an invite to our slack channel and we will get back to you ASAP.
