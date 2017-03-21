@@ -11,6 +11,7 @@ The aim of this section is to assist those seeing to contribute. This section co
 
 
 <a name="How"/>
+
 ## How to Contribute
 
 To contribute, fork the [repo](https://github.com/KevinFasusi/supplychainpy) and clone to your system using:
@@ -20,6 +21,7 @@ $ git clone https://github.com/<name-of-your-repo>/supplychainpy
 ```
 
 <a name="Settings"/>
+
 ## Setting up a Development Environment
 
 A development environment can be set up using the Anaconda package management environment provided by Continuum Analytics.
@@ -64,6 +66,7 @@ A development environment can be set up using the Anaconda package management en
 6. All good? Awesome! Happy Dev'ing (if not check the issues board and raise a new [issue](https://github.com/KevinFasusi/supplychainpy/issues). Make sure to copy and paste the output. In addition to posting an issue, hop on <a href="#Slack"> slack</a>).
 
 <a name="Structure"/>
+
 ## Library Structure
 
 The library is structured for ease of maintenance. There is a separation between public and private modules, making refactoring or reimplementation less likely to break contracts and minimise non-compatible change to the API. This is a constant battle and the aim is to keep improving.
@@ -127,10 +130,12 @@ Add documentation with the following steps:
     
     
 <a name="Issues"/> 
+
 ## Open Issues Specifically Marked as Community
 **To be updated**
 
 <a name="Slack"/>
+
 ## Join the Slack Channel
 
 Reach out! We want to build a friendly collaborative environment with plenty of healthy debate about the direction and the code. Send an [email](mailto:kevin@supplybi.com) requesting an invite to our slack channel and we will get back to you ASAP.

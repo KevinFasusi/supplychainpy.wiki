@@ -23,6 +23,7 @@ The library also contains a set of quick visualisations and reports to superchar
 Many of the first modules developed were low hanging fruit. Supply Chain management is not only about inventory management and optimisation. There is every intention of implementing production scheduling and capacity planning, warehouse optimisation and logistics optimisation features (see <a href="#roadmap"> roadmap</a> for more details).
 
 <a name="purpose"/>
+
 ## What is Supplychainpy For?
 
 Big data tools are 'so hot right now' but many of the insights that can be made with a substantially smaller dataset are often left to bespoke spreadsheets.
@@ -42,6 +43,7 @@ However, Supply Chain Management is a broad field of enquiry. Supplychainpy also
 
 
 <a name="problem"/>
+
 ## What is Problem Does supplychainpy Solve?
 
 Quite often Demand Planners, Buyers, Supply Chain Analysts and BI Analysts have to create their tools in Microsoft Excel for one reason or another. Supplychainpy aims to:

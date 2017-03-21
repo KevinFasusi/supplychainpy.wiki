@@ -1,3 +1,3 @@
 1.[Home](https://github.com/kevinfasusi/supplychainpy/wiki)
 
-+ [Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute.md)
+2.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
