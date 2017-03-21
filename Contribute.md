@@ -49,7 +49,7 @@ A development environment can be set up using the Anaconda package management en
     ```
     
 4.    Install requirements for development (make sure you are in the root folder of the supplychainpy library check to see if you can see the dev_requirements.txt file in the current folder):
- 
+
 	```
 	$ pip install dev_requiments.txt
 	```
