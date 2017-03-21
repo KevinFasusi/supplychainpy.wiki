@@ -1,5 +1,3 @@
-# Contribute
-
 The aim of this section is to assist those seeing to contribute. This section covers:
 
 1. <a href="#How">How to Contribute</a>
@@ -51,11 +49,10 @@ A development environment can be set up using the Anaconda package management en
     ```
     
 4.    Install requirements for development (make sure you are in the root folder of the supplychainpy library check to see if you can see the dev_requirements.txt file in the current folder):
-    
-    ```
-    $ pip install dev_requiments.txt
-    
-    ```
+ 
+	```
+	$ pip install dev_requiments.txt
+	```
     
 5. Run all the unit test to verify your environment is setup correctly. This may take some time depending on your machine; you might want to get some coffee. If any of the tests fail due to missing package, install the missing package:
 
@@ -91,6 +88,7 @@ Each issue marked as 'community' will contain information regarding the contribu
 Some tests for the public API may already be written. The tests may either be essential or for guidance and will be indicated accordingly. It is expected that any other tests required will be added by the contributor, to maintain a high level of coverage.
 
 <a name="Contribution"/>
+
 ## Your Code Contribution 
 
 As much as possible, following the usual rules for good design is expected.
