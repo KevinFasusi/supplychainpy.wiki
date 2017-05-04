@@ -2,7 +2,7 @@
 
 2.[Command Line](https://github.com/kevinfasusi/supplychainpy/wiki/CommandLine)
 
-3.[Project Files](https://github.com/kevinfasusi/supplychainpy/wiki/ProjectFiles)
+3.[Project Files](https://github.com/kevinfasusi/supplychainpy/wiki/Project%20Files)
 
 4.[Reporting Database](https://github.com/kevinfasusi/supplychainpy/wiki/Reporting%20Database)
 
