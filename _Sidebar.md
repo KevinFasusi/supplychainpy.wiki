@@ -1,3 +1,9 @@
 1.[Home](https://github.com/kevinfasusi/supplychainpy/wiki)
 
-2.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
+2.[Command Line](https://github.com/kevinfasusi/supplychainpy/wiki/CommandLine)
+
+3.[Project Files](https://github.com/kevinfasusi/supplychainpy/wiki/ProjectFiles)
+
+4.[Reporting Database](https://github.com/kevinfasusi/supplychainpy/wiki/ReportingDatabase)
+
+5.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
