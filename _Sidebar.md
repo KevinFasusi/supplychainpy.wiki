@@ -1,6 +1,6 @@
 1.[Home](https://github.com/kevinfasusi/supplychainpy/wiki)
 
-2.[Command Line](https://github.com/kevinfasusi/supplychainpy/wiki/CommandLine)
+2.[Command Line](https://github.com/kevinfasusi/supplychainpy/wiki/Command%20Line)
 
 3.[Project Files](https://github.com/kevinfasusi/supplychainpy/wiki/Project%20Files)
 
