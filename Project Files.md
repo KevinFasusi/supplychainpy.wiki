@@ -52,7 +52,7 @@ The project contains several directories and files. A brief description is provi
 	   <td>All the requirements necessary to have a working development environment.</td>
    </tr>
    <tr>
-	   <td>docker\_requirements.txt</td>
+	   <td>docker_requirements.txt</td>
 	   <td>All the requirements necessary to have a working docker environment.</td>
    </tr>
    <tr>

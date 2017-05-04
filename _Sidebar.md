@@ -4,6 +4,6 @@
 
 3.[Project Files](https://github.com/kevinfasusi/supplychainpy/wiki/ProjectFiles)
 
-4.[Reporting Database](https://github.com/kevinfasusi/supplychainpy/wiki/ReportingDatabase)
+4.[Reporting Database](https://github.com/kevinfasusi/supplychainpy/wiki/Reporting%20Database)
 
 5.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
