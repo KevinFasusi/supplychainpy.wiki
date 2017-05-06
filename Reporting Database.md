@@ -1,6 +1,6 @@
 The database aims for 3rd form normalisation and not the star schema. The project places more value in data integrity and small storage requirements than in the possible speed increase offered by a star schema. Since the resulting database will likely reside on the analyst's workstation, storage constraints are an important consideration.
 
-[[images/logo.png]]
+[[images/schema.png]]
 
 
 The suite uses an SQLite database for the backend by default. There are plans to allow the user to change their preferred database. However, SQLite is robust and durable. Also, the file generated can be easily relocated or sent via email.
@@ -176,3 +176,37 @@ INNER JOIN transaction_log AS tlg ON (ia.transaction_log_id == tlg.id)
 WHERE (tlg.id == 1);
 ```
 
+The SKU, Dashboard and Raw Data views all use the currency table, for example:
+
+```python
+@dashboard_blueprint.route('/sku_detail', methods=['GET'])
+@dashboard_blueprint.route('/sku_detail/<string:sku_id>', methods=['GET'])
+def sku(sku_id: str = None):
+	# removed code
+	cur = db.session.query(Currency).all()
+return flask.render_template('dashboard/sku.html', currency=cur)
+``` 
+
+The currency code itself is retrieved in the jinja2 template, for exapmple page `supplychainpy/supplychainpy/reporting/blueprints/dashboard/templates/dashboard/sku.html`:
+
+```html
+{% for sku in inventory %}
+                <tr>
+                    <th>Economic Order (qty):</th>
+                    <td>{{sku.economic_order_quantity}}</td>
+                </tr>
+                {% for cur in currency if (cur.id == sku.currency_id) %}
+                {% autoescape false %}
+                {% set sym = cur.symbol %}
+                <tr>
+                    <th>Retail Price</th>
+                    <td>{{sym}}{{"{:,.2f}".format(sku.retail_price)}}</td>
+                </tr>
+                <tr>
+                ...
+```
+
+The reuslt can be seen in the UI:
+
+
+[[images/currency.png]]
