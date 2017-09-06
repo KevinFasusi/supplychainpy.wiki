@@ -6,6 +6,6 @@
 
 4.[Reporting Database](https://github.com/kevinfasusi/supplychainpy/wiki/Reporting%20Database)
 
-5.[Roadmap](https://github.com/kevinfasusi/supplychainpy/wiki/Raodmap)
+5.[Roadmap](https://github.com/kevinfasusi/supplychainpy/wiki/Roadmap)
 
 6.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
