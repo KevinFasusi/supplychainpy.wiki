@@ -1,0 +1,5 @@
+The reporting feature in the supplychainpy library was built using Flask and comes prepacked with uWSGI - an application server. Client side, the prepackaged Flask server is used to serve the reporting feature. However, the Flask documentation states that this server is best used for debugging and testing, not for production. In most use cases the reports will be deployed client side and as such will likely have only one user making page requests. In this situation the built in sever is very useful.
+
+In the scenario where an analyst wishes to share the reports with a team, on a private internal server, a more robust setup might be necessary. Supplychainpy is experimenting with deploying the reports to a server (Ubuntu 16.04) using Nginx and Gunicorn. Below is a step by step guide based on the supplychainpy 0.0.5 (which is still under development).
+
+# 
