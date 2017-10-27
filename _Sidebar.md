@@ -8,4 +8,8 @@
 
 5.[Roadmap](https://github.com/kevinfasusi/supplychainpy/wiki/Roadmap)
 
-6.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
+6.[Deploy to Application Server](https://github.com/kevinfasusi/supplychainpy/wiki/Deploy%20Server)
+
+7.[Contribute](https://github.com/kevinfasusi/supplychainpy/wiki/Contribute)
+
+
