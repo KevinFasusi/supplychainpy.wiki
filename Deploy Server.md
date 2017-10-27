@@ -80,7 +80,7 @@ Build the library from source using the bash script provided. The script takes t
 (suchpy_env)$ bash packaging_helper.sh supplychainpy suchpy_env bdist_wheel
 ```
 
-The script will uninstall any previous version of the supplychainpy library and build a new package from source using `bdist_wheel`, before finally installing the new package. If the script has been successful, skip to <a href="#dependencies"> Install Dependencies and Copy Test Data File </a>
+The script will uninstall any previous version of the supplychainpy library and build a new package from source using `bdist_wheel`, before finally installing the new package. If the script has been successful, skip to <a href="#dependency"> Install Dependencies and Copy Test Data File </a>
 
 If script above fails, make sure you are in the root directory of the 'supplychainpy' library and continue with the manual process below.
 
@@ -108,7 +108,7 @@ Navigate to the newly created 'dist' folder and install the package (the package
 (suchpy_env)$ pip install supplychainpy.0.0.x-cp35-cp35m-linux_x86_64.whl
 ```
 
-<a name="purpose"/>
+<a name="dependency"/>
 
 ### Install Dependencies and Copy Test Data File
 
